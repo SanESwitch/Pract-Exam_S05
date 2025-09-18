@@ -1,0 +1,7 @@
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\bin\Debug\Pract_S05.exe.config
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\bin\Debug\Pract_S05.exe
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\bin\Debug\Pract_S05.pdb
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\obj\Debug\Pract_S05.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\obj\Debug\Pract_S05.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\obj\Debug\Pract_S05.exe
+C:\Users\Usuario\Desktop\PRACT-S5\Pract_S05\Pract_S05\obj\Debug\Pract_S05.pdb
